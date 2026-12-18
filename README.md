@@ -1,5 +1,9 @@
 # Online Food Ordering System — Kubernetes Deployment & Monitoring (SSED ESE Set B)
 
+- **Student Name:** Akshit Jawla
+- **University Roll Number:** 202401100400026
+- **Forked Repository:** https://github.com/Akshit0219/SSED-ESE-Set-B
+
 Containerized deployment and observability setup for the Online Food Ordering System (**Angular 18** frontend, **Java 17 / Spring Boot 3.3.5** backend, and **MySQL 8.0** database) on Kubernetes, monitored with **Prometheus**, **kube-state-metrics**, and **Grafana**.
 
 ---
